@@ -1,0 +1,16 @@
+{
+  "name": "3b.florence",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch scss/global.scss styles/raw/style.css",
+    "purgecss": "purgecss -css styles/raw/style.css --content index.html -o styles/cleaned/style.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}
